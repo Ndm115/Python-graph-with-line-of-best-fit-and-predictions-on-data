@@ -18,10 +18,10 @@ This project visualizes the relationship between **years of experience, educatio
 
 ---
 
-## Code Overview
+## Overview
 
 ```python
-# (Your full Python code goes here, exactly as in your file)
+
 Requirements
 Python 3.x
 
